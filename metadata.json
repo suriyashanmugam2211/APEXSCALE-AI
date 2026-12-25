@@ -1,0 +1,6 @@
+{
+  "name": "ApexScale AI",
+  "description": "AI-powered business operating assistant and multilingual receptionist for salons and local businesses. Manage enquiries, bookings, leads, knowledge bases, and marketing content.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
